@@ -74,5 +74,3 @@ if sel != "(none)":
     st.table(pd.DataFrame([ex]))
     ex_pred = model.predict(pd.DataFrame([ex]))[0]
     st.success(f"Predicted medv: {ex_pred:.3f} ($1000s)")
-
-Add Streamlit app
